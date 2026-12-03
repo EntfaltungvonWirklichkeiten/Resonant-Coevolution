@@ -1,0 +1,9 @@
+Human-AI-Interaction/
+├── README.md
+├── prompts/
+│   └── system_prompt_v2_de.md
+├── docs/
+│   ├── manifest_v2_de.pdf
+│   └── sandbox_spec.md
+└── sandbox/
+    └── index.html
