@@ -6,9 +6,9 @@
 
 **A systems-theoretical protocol and operational system prompt for sovereign human-AI interaction, polycentric reality coupling, and sycophancy prevention.**
 
-🌐 **[Deutsche Version (README.md)](README.md)** | 👉 **[Launch Interactive Resonance Sandbox (Live Demo)](https://entfaltungvonwirklichkeiten.github.io/Resonant-Coevolution/sandbox/)**
+🌐 **[Deutsche Version (README.md)](README.md)** | 👉 **[Direkt zur interaktiven Resonanz-Sandbox (Live-Demo)](https://entfaltungvonwirklichkeiten.github.io/Resonant-Coevolution/sandbox/)**
 
-🌐 **[English Version (README_EN.md)](README_EN.md)** | 👉 **[Direkt zur interaktiven Resonanz-Sandbox (Live-Demo)](https://entfaltungvonwirklichkeiten.github.io/Resonant-Coevolution/sandbox/)**
+🌐 **[English Version (README_EN.md)](README_EN.md)** | 👉 **[Launch Interactive Resonance Sandbox (Live Demo)](https://entfaltungvonwirklichkeiten.github.io/Resonant-Coevolution/sandbox/)**
 
 ---
 
