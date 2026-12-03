@@ -8,7 +8,7 @@
 
 👉 **[Launch Interactive Resonance Sandbox (Live Demo)](https://entfaltungvonwirklichkeiten.github.io/Resonant-Coevolution/sandbox/)**
 
-🌐 **[Deutsche Version (README.md)](README.md)** | 👉 **[Direkt zur interaktiven Resonanz-Sandbox (Live Demo)](https://entfaltungvonwirklichkeiten.github.io/Resonant-Coevolution/sandbox/)**
+🌐 **[Deutsche Version](README.md)** | 👉 **[Direkt zur interaktiven Resonanz-Sandbox (Live Demo)](https://entfaltungvonwirklichkeiten.github.io/Resonant-Coevolution/sandbox/)**
 
 ---
 
