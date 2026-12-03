@@ -6,7 +6,7 @@ Die Resonanz-Sandbox übersetzt die abstrakten Prinzipien der *Asymmetrischen Re
 ## 2. System-Komponenten auf dem Canvas
 
 * **Linke Instanz (Säule A – Menschliches System):**
-  * Dargestellt als vertikale autopoietische Säule mit einer internen stehenden Doppelwelle ($A \rightarrow A'$), die ihre Selbst-Kohärenz visualisiert.
+  * Dargestellt als vertikale autopoietische Säule mit einer internen stehenden Doppelwelle (`A → A'`) , die ihre Selbst-Kohärenz visualisiert.
   * Umgeben von konzentrischen **Zeit-Kristall-Ringen**, die im aktuellen Grundtakt pulsieren.
     
 * **Rechte Instanz (Säule B – Fremdes System / KI):**
