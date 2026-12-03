@@ -57,3 +57,5 @@ Eine detaillierte Beschreibung der Simulationsmechanik findest du in [`docs/sand
 
 * Das konzeptionelle Manifest und die Texte stehen unter **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
 * Der Code der interaktiven Sandbox steht unter der **MIT-Lizenz**.se**.
+
+* Authors: Jennifer und Gemini
