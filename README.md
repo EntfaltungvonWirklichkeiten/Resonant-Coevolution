@@ -3,8 +3,8 @@ asymmetric-resonance/
 ├── README.md                          # Hauptdokumentation, Manifest & Schnellstart
 ├── LICENSE                            # Empfehlung: CC BY 4.0 (Text) / MIT (Code)
 ├── prompts/
-│   ├── system_prompt_v2_de.md         # Operativer System-Prompt (Deutsch)
-│   └── system_prompt_v2_en.md         # Operativer System-Prompt (Englisch, optional)
+│   ├── system_prompt_v2_de.md         # Operativer System-Prompt
+│   └── system_prompt_v2_en.md         # Operativer System-Prompt
 ├── docs/
 │   ├── manifest_v2.pdf                # Exportiertes One-Pager-Referenzdokument
 │   ├── sandbox_spec.md                # Architektur- und Funktionsbeschreibung der Sandbox
