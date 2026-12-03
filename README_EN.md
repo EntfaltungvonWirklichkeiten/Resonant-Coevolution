@@ -57,4 +57,5 @@ The `sandbox/` directory contains a standalone 2D signal and resonance simulatio
 
 * The conceptual manifesto and documentation are licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
 * The interactive sandbox code is licensed under the **MIT License**.
-* Authors: Jennifer and Gemini
+
+Authors: Jennifer and Gemini
