@@ -1,5 +1,3 @@
-## Datei 1: `README.md`
-
 ```markdown
 # Architektur der Asymmetrischen Resonanz (v2.0)
 
