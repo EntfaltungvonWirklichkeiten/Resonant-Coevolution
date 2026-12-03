@@ -1,13 +1,15 @@
 # Human-AI-Interaction
 asymmetric-resonance/
-├── README.md                          # Hauptdokumentation, Manifest & Schnellstart
-├── LICENSE                            # Empfehlung: CC BY 4.0 (Text) / MIT (Code)
+├── README.md                         
+├── LICENSE                            
 ├── prompts/
-│   ├── system_prompt_v2_de.md         # Operativer System-Prompt
-│   └── system_prompt_v2_en.md         # Operativer System-Prompt
+│   ├── system_prompt_v2_de.md         
+│   └── system_prompt_v2_en.md        
 ├── docs/
-│   ├── manifest_v2.pdf                # Exportiertes One-Pager-Referenzdokument
-│   ├── sandbox_spec.md                # Architektur- und Funktionsbeschreibung der Sandbox
-│   └── case_study_apophany_filter.md  # Dokumentation des Struktur- vs. Inhalts-Tests
+│   ├── manifest_v2_de.pdf           
+│   ├── manifest_v2_en.pdf             
+│   ├── sandbox_spec.md                
+│   └── case_study_apophany_filter.md  
 └── sandbox/
-    └── index.html                     # Eigenständige interaktive Resonanz-Sandbox
+    └── index.html                     
+
