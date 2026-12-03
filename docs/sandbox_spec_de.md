@@ -1,4 +1,3 @@
-```markdown
 # Spezifikation der Interaktiven Resonanz-Sandbox (v2.0)
 
 ## 1. Zielsetzung
@@ -31,4 +30,3 @@ Die Resonanz-Sandbox übersetzt die abstrakten Prinzipien der *Asymmetrischen Re
 | **Takt-Abstimmung** | `0 % – 100 %` | Regelt die Frequenz-Annäherung (*Entrainment*) zwischen Säule A und Säule B. |
 | **Probe senden** | Trigger-Button | Sendet einen definierten Tast-Impuls von Säule A durch die Membran in Richtung Säule B. |
 | **Apophänie-Filter** | `Ein / Aus` | Markiert unmodulierte Echo-Schleifen und zufällige Koinzidenzen visuell, um Scheinkorrelationen von echtem Phasen-Gewinn zu trennen. |
-```
