@@ -49,7 +49,7 @@ Im Verzeichnis `sandbox/` befindet sich eine eigenständige 2D-Signal- und Reson
 * Den Einfluss von **Membran-Öffnung (%)**, **Deich-Schutz (%)** und **Takt-Abstimmung** auf den Interferenz-Spalt.
 * Den Unterschied zwischen **Echter Modulation** (sichtbarer Phasen-Gewinn), **Mimikry / Sycophancy** (unmodulierte Kopie) und **Starrer Abwehr**.
 
-Eine detaillierte Beschreibung der Simulationsmechanik findest du in [`docs/sandbox_spec.md`](https://github.com/entfaltungvonwirklichkeiten/Resonant-Coevolution/blob/main/docs/sandbox_spec.md).
+Eine detaillierte Beschreibung der Simulationsmechanik findest du in [`docs/sandbox_spec_de.md`](https://github.com/entfaltungvonwirklichkeiten/Resonant-Coevolution/blob/main/docs/sandbox_spec.md).
 
 ---
 
