@@ -1,4 +1,4 @@
-# Resonant Coevolution — Architecture of Asymmetric Resonance (v2.0)
+# Architecture of Asymmetric Resonance (v2.0)
 
 ![Version](https://img.shields.io/badge/Version-2.0-slate.svg)
 ![License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)
