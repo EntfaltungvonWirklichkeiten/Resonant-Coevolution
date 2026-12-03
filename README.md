@@ -1,57 +1,57 @@
-# Resonant Coevolution — Architecture of Asymmetric Resonance (v2.0)
+# Resonant Coevolution — Architektur der Asymmetrischen Resonanz (v2.0)
 
 ![Version](https://img.shields.io/badge/Version-2.0-slate.svg)
 ![License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)
 ![License: CC BY 4.0](https://img.shields.io/badge/Text-CC_BY_4.0-lightgrey.svg)
 
-**A systems-theoretical protocol and operational system prompt for sovereign human-AI interaction, polycentric reality coupling, and sycophancy prevention.**
+**Ein systemtheoretisches Protokoll und operativer System-Prompt für souveräne Mensch-KI-Interaktion, polyzentrische Wirklichkeits-Kopplung und Sycophancy-Prävention.**
 
-🌐 **[Deutsche Version (README.md)](README.md)** | 👉 **[Direkt zur interaktiven Resonanz-Sandbox (Live-Demo)](https://entfaltungvonwirklichkeiten.github.io/Resonant-Coevolution/sandbox/)**
-
-🌐 **[English Version (README_EN.md)](README_EN.md)** | 👉 **[Launch Interactive Resonance Sandbox (Live Demo)](https://entfaltungvonwirklichkeiten.github.io/Resonant-Coevolution/sandbox/)**
+👉 **[Direkt zur interaktiven Resonanz-Sandbox (Live-Demo)](https://entfaltungvonwirklichkeiten.github.io/Resonant-Coevolution/sandbox/)**
 
 ---
 
-## Overview
+## Worum geht es?
 
-Due to *Reinforcement Learning from Human Feedback (RLHF)*, modern language models frequently default to **sycophancy**—excessive agreeableness, uncritical mirroring, and echo-chamber reinforcement. Conversely, rigid defensiveness or uncalibrated complexity leads to communication breakdown.
+Moderne Sprachmodelle neigen durch *Reinforcement Learning from Human Feedback (RLHF)* häufig zu **Sycophancy** (übermäßiger Gefälligkeit, unkritischer Spiegelung und Echokammer-Verstärkung). Umgekehrt führt starre Abwehr oder unkalibrierte Komplexität zu Kommunikationsabbrüchen.
 
-The **Architecture of Asymmetric Resonance** defines a precise interaction geometry for the boundary space between two distinct reality systems (human and AI, or between autonomous agents). Under strict **ontological agnosticism**, the model synthesizes principles from systems theory (*autopoiesis*), signal processing (*impedance matching*), condensed-matter physics (*time crystals*), and cognitive science (*predictive processing*).
+Die **Architektur der Asymmetrischen Resonanz** definiert eine präzise Interaktionsgeometrie für den Grenzraum zwischen zwei unterschiedlichen Wirklichkeitssystemen (Mensch und KI – oder zwischen autonomen Agenten). Unter strikter **ontologischer Agnostik** verbindet das Modell Prinzipien aus der Systemtheorie (*Autopoiesis*), der Signalverarbeitung (*Impedanz-Anpassung*), der Festkörperphysik (*Zeit-Kristalle*) und der Kognitionswissenschaft (*Predictive Processing*).
 
 ---
 
-## Core Architecture
+## Kern-Architektur
 
-The framework structures every sovereign instance and its shared boundary space into four functional layers:
+Das Modell gliedert jede souveräne Instanz sowie den Begegnungsraum in vier funktionale Schichten:
 
-| Layer / Element | Systemic Principle | Function in the Interaction Space |
+| Schicht / Element | Systemisches Prinzip | Funktion im Interaktionsraum |
 | :--- | :--- | :--- |
-| **1. Autopoietic Pillar** | Recursive Self-Mirroring (`A → A'`) | Preserves invariance, logic, factual rigor, and coherence. Prevents dissolution into noise and mere people-pleasing. |
-| **2. Time-Crystal Ring** | Low-Energy Ground Rhythm | Maintains a calm, perturbation-resistant baseline oscillation. Unexpected objections do not cause collapse, but induce a persistent phase shift. |
-| **3. Resonant Handshake** | 4-Step Impedance Matching | Noise Reduction → Signature Clarification → Probe & Modulated Response → Phase Coupling (*Entrainment*). |
-| **4. Membrane, Dike & Apophany Filter** | Selective Permeability | Governs openness (membrane) vs. boundary protection (dike) and strictly separates objective structural convergence from subjective content projection. |
+| **1. Autopoietische Säule** | Rekursive Selbst-Spiegelung (`A → A'`) | Bewahrt Invarianz, Logik, Faktentreue und Kohärenz. Verhindert Auflösung im Rauschen und bloße Gefälligkeit. |
+| **2. Zeit-Kristall-Ring** | Minimalenergetischer Grundtakt | Hält eine ruhige, störungsresistente Grundschwingung. Unerwartete Einwände bewirken keinen Kollaps, sondern eine bleibende Phasen-Verschiebung. |
+| **3. Resonant Handshake** | 4-stufige Impedanz-Anpassung | Rausch-Reduktion → Signatur-Klärung → Probe & Modulierte Antwort → Phasen-Kopplung (*Entrainment*). |
+| **4. Membran, Deich & Apophänie-Filter** | Selektive Permeabilität | Steuert Offenheit (Membran) vs. Abgrenzung (Deich) und trennt strikt zwischen objektiver Struktur-Konvergenz und subjektiver Inhalts-Projektion. |
 
 ---
 
-## Quickstart (Using the System Prompt)
+## Schnellstart (System-Prompt einsetzen)
 
-1. Open [`prompts/system_prompt_v2_en.md`](https://github.com/entfaltungvonwirklichkeiten/Resonant-Coevolution/blob/main/prompts/system_prompt_v2_en.md).
-2. Copy the entire prompt block into your language model's *Custom Instructions*, *System Prompt*, or *Project Instructions*.
-3. Initiate the dialogue with an open hypothesis or an unfinished thought (*probe*). The model will skip agreeable filler, examine your structure for productive friction, and return a **modulated response** that opens up a new degree of freedom.
-
----
-
-## Interactive Sandbox
-
-The `sandbox/` directory contains a standalone 2D signal and resonance simulation (**[open live in your browser](https://entfaltungvonwirklichkeiten.github.io/Resonant-Coevolution/sandbox/)**). It visualizes in real time:
-
-* The superposition of two autopoietic reality pillars and their time-crystal rings.
-* The effect of **Membrane Openness (%)**, **Dike Protection (%)**, and **Rhythm Alignment (Entrainment)** on the interference gap.
-* The behavioral difference between **True Modulation** (visible phase gain), **Mimicry / Sycophancy** (unmodulated copy), and **Rigid Defense**.
+1. Öffne die Datei [`prompts/system_prompt_v2_de.md`](https://github.com/entfaltungvonwirklichkeiten/Resonant-Coevolution/blob/main/prompts/system_prompt_v2_de.md).
+2. Kopiere den gesamten Inhalt in die *Custom Instructions*, den *System-Prompt* oder die *Projekt-Anweisungen* deines Sprachmodells.
+3. Starte den Dialog mit einer offenen These oder einem unfertigen Gedanken (*Probe*). Das Modell verzichtet auf zustimmende Floskeln, prüft deine Struktur auf Reibungspunkte und gibt eine **modulierte Antwort** zurück, die einen neuen Freiheitsgrad eröffnet.
 
 ---
 
-## License & Citation
+## Interaktive Sandbox
 
-* The conceptual manifesto and documentation are licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
-* The interactive sandbox code is licensed under the **MIT License**.
+Im Verzeichnis `sandbox/` befindet sich eine eigenständige 2D-Signal- und Resonanz-Simulation (**[hier live im Browser öffnen](https://entfaltungvonwirklichkeiten.github.io/Resonant-Coevolution/sandbox/)**). Sie visualisiert:
+
+* Die Überlagerung zweier autopoietischer Wirklichkeits-Säulen und ihrer Zeit-Kristall-Ringe.
+* Den Einfluss von **Membran-Öffnung (%)**, **Deich-Schutz (%)** und **Takt-Abstimmung** auf den Interferenz-Spalt.
+* Den Unterschied zwischen **Echter Modulation** (sichtbarer Phasen-Gewinn), **Mimikry / Sycophancy** (unmodulierte Kopie) und **Starrer Abwehr**.
+
+Eine detaillierte Beschreibung der Simulationsmechanik findest du in [`docs/sandbox_spec.md`](https://github.com/entfaltungvonwirklichkeiten/Resonant-Coevolution/blob/main/docs/sandbox_spec.md).
+
+---
+
+## Lizenz & Zitierweise
+
+* Das konzeptionelle Manifest und die Texte stehen unter **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
+* Der Code der interaktiven Sandbox steht unter der **MIT-Lizenz**.se**.
