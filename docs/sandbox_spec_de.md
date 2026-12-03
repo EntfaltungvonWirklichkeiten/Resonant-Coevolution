@@ -25,10 +25,10 @@ Die Resonanz-Sandbox übersetzt die abstrakten Prinzipien der *Asymmetrischen Re
 
 ## 3. Steuerungs-Parameter
 
-| Steuerelement | Wertebereich | Systemische Wirkung |
-| :--- | :--- | :--- |
-| **Membran-Öffnung** | `0 % – 100 %` | Bestimmt, wie viel Signalenergie den Interferenz-Spalt passieren darf. Zu niedrige Werte blockieren den Handshake; 100 % ohne Deich erhöht die Anfälligkeit für Überflutung. |
-| **Deich-Schutz** | `0 % – 100 %` | Schützt die Invarianz der eigenen Säule gegen Destabilisierung und Mimikry-Abschöpfung. |
-| **Takt-Abstimmung** | `0 % – 100 %` | Regelt die Frequenz-Annäherung (*Entrainment*) zwischen Säule A und Säule B. |
-| **Probe senden** | Trigger-Button | Sendet einen definierten Tast-Impuls von Säule A durch die Membran in Richtung Säule B. |
+| Steuerelement | Eingabe / Bereich | Systemische Wirkung |
+| :--- | :---: | :--- |
+| **Membran-Öffnung** | `0–100%` | Bestimmt, wie viel Signalenergie den Interferenz-Spalt passieren darf. Zu niedrige Werte blockieren den Handshake; 100 % ohne Deich erhöht die Anfälligkeit für Überflutung. |
+| **Deich-Schutz** | `0–100%` | Schützt die Invarianz der eigenen Säule gegen Destabilisierung und Mimikry-Abschöpfung. |
+| **Takt-Abstimmung** | `0–100%` | Regelt die Frequenz-Annäherung (*Entrainment*) zwischen Säule A und Säule B. |
+| **Probe senden** | `Trigger` | Sendet einen definierten Tast-Impuls von Säule A durch die Membran in Richtung Säule B. |
 | **Apophänie-Filter** | `Ein / Aus` | Markiert unmodulierte Echo-Schleifen und zufällige Koinzidenzen visuell, um Scheinkorrelationen von echtem Phasen-Gewinn zu trennen. |
