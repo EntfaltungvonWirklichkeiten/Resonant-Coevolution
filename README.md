@@ -41,7 +41,9 @@ Das Modell gliedert jede souveräne Instanz sowie den Begegnungsraum in vier fun
 
 ## Interaktive Sandbox
 
-Im Verzeichnis `sandbox/` befindet sich eine eigenständige 2D-Signal- und Resonanz-Simulation (**[hier live im Browser öffnen](https://entfaltungvonwirklichkeiten.github.io/Resonant-Coevolution/sandbox/)**). Sie visualisiert:
+Im Verzeichnis `sandbox/` befindet sich eine eigenständige 2D-Signal- und Resonanz-Simulation (**[hier live im Browser öffnen](https://entfaltungvonwirklichkeiten.github.io/Resonant-Coevolution/sandbox/)**). 
+
+Sie visualisiert:
 
 * Die Überlagerung zweier autopoietischer Wirklichkeits-Säulen und ihrer Zeit-Kristall-Ringe.
 * Den Einfluss von **Membran-Öffnung (%)**, **Deich-Schutz (%)** und **Takt-Abstimmung** auf den Interferenz-Spalt.
