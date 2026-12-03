@@ -49,8 +49,8 @@ The `sandbox/` directory contains a standalone 2D signal and resonance simulatio
 * The effect of **Membrane Openness (%)**, **Dike Protection (%)**, and **Rhythm Alignment (Entrainment)** on the interference gap.
 * The behavioral difference between **True Modulation** (visible phase gain), **Mimicry / Sycophancy** (unmodulated copy), and **Rigid Defense**.
 
-* A detailed description of the simulation mechanics can be found in |`docs/sandbox_spec_en.md`](https://github.com/entfaltungvonwirklichkeiten/Resonant-Coevolution/blob/main/docs/sandbox_spec_en.md).
-  
+* A detailed description of the simulation mechanics can be found in [`docs/sandbox_spec_en.md`](https://github.com/entfaltungvonwirklichkeiten/Resonant-Coevolution/blob/main/docs/sandbox_spec_en.md).
+
 ---
 
 ## License & Citation
