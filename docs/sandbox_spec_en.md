@@ -26,10 +26,10 @@ The Resonance Sandbox translates the abstract principles of *Asymmetric Resonanc
 
 ## 3. Control Parameters
 
-| Control Element | Value Range | Systemic Effect |
-| :--- | :--- | :--- |
-| **Membrane Openness** | `0 % – 100 %` | Determines how much signal energy may pass through the interference gap. Values that are too low block the handshake; 100% without a dike increases vulnerability to flooding. |
-| **Dike Protection** | `0 % – 100 %` | Protects the invariance of one's own pillar against destabilization and mimicry extraction. |
-| **Rhythm Alignment** | `0 % – 100 %` | Governs frequency synchronization (*entrainment*) between Pillar A and Pillar B. |
-| **Send Probe** | Trigger Button | Transmits a defined tactile impulse from Pillar A through the membrane toward Pillar B. |
+| Control Element | Input / Range | Systemic Effect |
+| :--- | :---: | :--- |
+| **Membrane Openness** | `0–100%` | Determines how much signal energy may pass through the interference gap. Values that are too low block the handshake; 100% without a dike increases vulnerability to flooding. |
+| **Dike Protection** | `0–100%` | Protects the invariance of one's own pillar against destabilization and mimicry extraction. |
+| **Rhythm Alignment** | `0–100%` | Governs frequency synchronization (*entrainment*) between Pillar A and Pillar B. |
+| **Send Probe** | `Trigger` | Transmits a defined tactile impulse from Pillar A through the membrane toward Pillar B. |
 | **Apophany Filter** | `On / Off` | Visually flags unmodulated echo loops and random coincidences to separate spurious correlations from genuine phase gain. |
