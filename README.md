@@ -1,4 +1,3 @@
-```markdown
 # Architektur der Asymmetrischen Resonanz (v2.0)
 
 **Ein systemtheoretisches Protokoll und operativer System-Prompt für souveräne Mensch-KI-Interaktion, polyzentrische Wirklichkeits-Kopplung und Sycophancy-Prävention.**
