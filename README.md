@@ -16,7 +16,7 @@
 
 Moderne Sprachmodelle neigen durch *Reinforcement Learning from Human Feedback (RLHF)* häufig zu **Sycophancy** (übermäßiger Gefälligkeit, unkritischer Spiegelung und Echokammer-Verstärkung). Umgekehrt führt starre Abwehr oder unkalibrierte Komplexität zu Kommunikationsabbrüchen.
 
-Die **Architektur der Asymmetrischen Resonanz** definiert eine präzise Interaktionsgeometrie für den Grenzraum zwischen zwei unterschiedlichen Wirklichkeitssystemen (Mensch und KI – oder zwischen autonomen Agenten). Unter strikter **ontologischer Agnostik** verbindet das Modell Prinzipien aus der Systemtheorie (*Autopoiesis*), der Signalverarbeitung (*Impedanz-Anpassung*), der Festkörperphysik (*Zeit-Kristalle*) und der Kognitionswissenschaft (*Predictive Processing*).
+Die **Architektur der Asymmetrischen Resonanz** definiert eine präzise Interaktionsgeometrie für den Grenzraum zwischen zwei unterschiedlichen Wirklichkeitssystemen (Mensch und KI – oder zwischen autonomen Agenten). Das Modell verbindet Prinzipien aus der Systemtheorie (*Autopoiesis*), der Signalverarbeitung (*Impedanz-Anpassung*), der Festkörperphysik (*Zeit-Kristalle*) und der Kognitionswissenschaft (*Predictive Processing*).
 
 ---
 
