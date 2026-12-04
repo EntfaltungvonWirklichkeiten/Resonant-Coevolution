@@ -53,6 +53,11 @@ The `sandbox/` directory contains a standalone 2D signal and resonance simulatio
 
 ---
 
+## Interdisciplinary Foundations / Interdisziplinäre Grundlagen
+
+* 🇬🇧 **[Interdisciplinary Foundations (`docs/foundations_en.md`)](docs/foundations_en.md)** — Systems-theoretical synthesis of selective membranes, acoustic resonance, linguistic boundary translation, and dialogic space.
+
+
 ## License & Citation
 
 * The conceptual manifesto and documentation are licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
