@@ -53,6 +53,8 @@ Eine detaillierte Beschreibung der Simulationsmechanik findest du in [`docs/sand
 
 ---
 
+## Interdisciplinary Foundations / Interdisziplinäre Grundlagen
+
 * 🇩🇪 **[Interdisziplinäre Grundlagen (`docs/foundations_de.md`)](docs/foundations_de.md)** — Systemtheoretische Synthese aus selektiver Membran, akustischer Resonanz, sprachlicher Grenzflächen-Übersetzung und dialogischem Zwischenraum.
 
 ---
